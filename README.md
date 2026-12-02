@@ -58,8 +58,8 @@ I learn by building the whole thing: the interface, the API, the deploy, and wha
 
 <div align="center">
 
-<sub><i>"The biggest lesson that can be read from 70 years of AI research is that general methods that leverage computation are ultimately the most effective, and by a large margin."</i></sub>
+<sub><i>"I see no limit to the capability of machines. The microchips are getting smaller and smaller and faster and faster and I can see them getting better than we are."</i></sub>
 <br>
-<sub>Rich Sutton, <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">The Bitter Lesson</a>, 2019</sub>
+<sub>Claude Shannon, <a href="https://gwern.net/doc/cs/algorithm/information/1987-liversidge.pdf">interview with Anthony Liversidge</a>, Omni, 1987</sub>
 
 </div>
