@@ -60,6 +60,6 @@ I learn by building the whole thing: the interface, the API, the deploy, and wha
 
 <sub><i>"The life which is unexamined is not worth living."</i></sub>
 <br>
-<sub>Socrates, in Plato's <a href="https://classics.mit.edu/Plato/apology.html">Apology</a> (Jowett translation)</sub>
+<sub>Socrates</sub>
 
 </div>
