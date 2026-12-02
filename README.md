@@ -58,6 +58,12 @@ I learn by building the whole thing: the interface, the API, the deploy, and wha
 
 <div align="center">
 
+<sub><i>"The life which is unexamined is not worth living."</i></sub>
+<br>
+<sub>Socrates, in Plato's <a href="https://classics.mit.edu/Plato/apology.html">Apology</a> (Jowett translation)</sub>
+
+<br>
+
 <sub><i>"I see no limit to the capability of machines. The microchips are getting smaller and smaller and faster and faster and I can see them getting better than we are."</i></sub>
 <br>
 <sub>Claude Shannon, <a href="https://gwern.net/doc/cs/algorithm/information/1987-liversidge.pdf">interview with Anthony Liversidge</a>, Omni, 1987</sub>
