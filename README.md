@@ -1,4 +1,7 @@
-hey, I'm Hasin.
+hey, I'm **Esrak**.
+
+> **Es·rak** &nbsp; /ˈɪs.ɹæk/ &nbsp; *ISS-rack* (sounds like "Israk")
+> <br>*noun* &nbsp;·&nbsp; a builder from Dhaka who ships things and fixes whatever breaks after.
 
 I'm in my last year of CS in Dhaka. Most of my time goes to building web products, and lately a lot of it goes somewhere between a Python notebook and a Rust compiler error.
 
