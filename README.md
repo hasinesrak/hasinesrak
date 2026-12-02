@@ -22,10 +22,8 @@ I'm still a newbie trying to do better, and I'd rather say that than pretend oth
 
 **private work (repos aren't public, happy to talk about them)**
 
-- **Munotes**: a local-first source notebook for Mac, built with Tauri, Rust and React. Chat runs on local models through Ollama, LM Studio or llama.cpp, and audio overviews use local speech models on Apple Silicon. It's an early build, not a full NotebookLM clone.
-- **CIELTS**: an AI-assisted IELTS mock-test platform I built for the Kiro-sponsored codingagents.fyi hackathon. It covers Listening, Reading, Writing and Speaking, with durable answer saving, server-side grading and AI feedback. It's still pre-launch.
-- **Cardiotoxicity research**: Python code, notebooks and a manuscript on cardiotoxicity, with reproducible experiments and scientific regression checks.
-- **DesignPhic**: a creative-agency platform with a portfolio, blog and admin dashboard. The frontend is React 19, Vite and Tailwind 4, and the backend is PHP with MySQL.
+- **A Rust-powered notes app** for Mac, built with Tauri, Rust and React. It's local-first: chat runs on local models through Ollama, LM Studio or llama.cpp, and audio overviews use local speech models on Apple Silicon. It's an early build.
+- **An AI-assisted IELTS mock-test platform** I built for a Kiro-sponsored hackathon. It covers Listening, Reading, Writing and Speaking, with durable answer saving, server-side grading and AI feedback. It's still pre-launch.
 - **Smaller ones**: an ESP32 smart greenhouse dashboard, plus several web apps in TypeScript and a couple of older PHP and C# projects.
 
 **how I like to work**
