@@ -1,58 +1,29 @@
-# hasin esrak
+hey, I'm Hasin.
 
-Final-year CS student in Dhaka. I like building small, sharp things that work, and learning the layer underneath them.
+I'm in my last year of CS in Dhaka. Most of my time goes to building web products, and lately a lot of it goes somewhere between a Python notebook and a Rust compiler error.
 
-Lately that means moving between **TypeScript** on the web, **Python** for AI/ML, and **Rust** for everything that should feel fast.
-
-<br>
-
-### Stack
-
-**Web**&nbsp;&nbsp;
-[![](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind&theme=dark)](https://skillicons.dev)
-
-**Data & infra**&nbsp;&nbsp;
-[![](https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,docker,kubernetes,cloudflare,githubactions&theme=dark)](https://skillicons.dev)
-
-**AI / ML**&nbsp;&nbsp;
-[![](https://skillicons.dev/icons?i=python,pytorch&theme=dark)](https://skillicons.dev)
-![Unsloth](https://img.shields.io/badge/Unsloth-fine--tuning-7cd4a8?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-agents-1c3c3c?style=flat-square&logo=langchain&logoColor=white)
-
-**Native & desktop**&nbsp;&nbsp;
-[![](https://skillicons.dev/icons?i=rust,tauri&theme=dark)](https://skillicons.dev)
-![GPUI](https://img.shields.io/badge/GPUI-Rust%20UI-f0a050?style=flat-square)
+I'm still a newbie trying to do better, and I'd rather say that than pretend otherwise.
 
 <br>
 
-### Things I've made
+**these days**
 
-**[Internity](https://github.com/hasinesrak/internity)**
-A role-based intern management platform. Two frontends, a scoped Hono API, MongoDB, attendance, assignments, AI help, shipped with Docker, Kubernetes and CI/CD.
+- fine-tuning models with Unsloth and wiring agents together with LangChain
+- learning Rust, and building desktop apps with Tauri and GPUI
+- keeping my web habits sharp with TypeScript, React, Node and Postgres
 
-**[PhotoUp](https://github.com/hasinesrak/photo-up)**
-A self-hosted photo gallery. React, Express, MySQL, JWT auth, with Argo CD handling deploys.
+**things I've shipped**
 
-**[UI Studio](https://github.com/hasinesrak/ui-studio-kirocrew)**
-An agent-powered builder that turns design-system markdown into editable React UI.
+- [internity](https://github.com/hasinesrak/internity): intern management with attendance, assignments and an AI assistant. It runs on Docker and Kubernetes.
+- [photo-up](https://github.com/hasinesrak/photo-up): a self-hosted photo gallery, deployed with Argo CD.
+- [ui-studio](https://github.com/hasinesrak/ui-studio-kirocrew): an agent that turns design-system markdown into editable React UI.
+- [discord-bot-cf](https://github.com/hasinesrak/discord-bot-cf): a Discord bot that lives on Cloudflare Workers.
+- [redditmusicplayernext](https://github.com/hasinesrak/redditmusicplayernext): a keyboard-driven music player on top of Reddit.
 
-**[Discord Bot CF](https://github.com/hasinesrak/discord-bot-cf)**
-A modular Discord bot living on Cloudflare Workers and a Durable Object.
+**how I like to work**
 
-**[Reddit Music Player](https://github.com/hasinesrak/redditmusicplayernext)**
-Browse Reddit, play YouTube, SoundCloud and Vimeo, drive it all from the keyboard.
-
-More small experiments live in [my repositories](https://github.com/hasinesrak?tab=repositories), including [netcheck](https://github.com/hasinesrak/netcheck), a one-command network and gaming latency check for Windows.
-
-<br>
-
-### How I work
-
-- Clear behavior first, clever later.
-- Small boundaries, code that is easy to delete.
-- Ship something people can try.
-- I use AI tools while building, and I own the architecture, the debugging and the final code.
+Clear behavior first. Small pieces that are easy to delete. Something people can try beats something perfect. I use AI tools along the way, but the architecture, the debugging and the final code are mine to answer for.
 
 <br>
 
-<sub>Based in Dhaka, Bangladesh. Still a newbie trying to do better, one repo at a time.</sub>
+<sub>TypeScript · Python · Rust · Postgres · MongoDB · Docker · Kubernetes · Cloudflare</sub>
