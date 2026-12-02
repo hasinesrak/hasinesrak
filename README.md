@@ -28,35 +28,26 @@ I'm still a newbie trying to do better, and I'd rather say that than pretend oth
 
 **how I like to work**
 
-Clear behavior first. Small pieces that are easy to delete. Something people can try beats something perfect. I use AI tools along the way, but the architecture, the debugging and the final code are mine to answer for.
+I learn by building the whole thing: the interface, the API, the deploy, and whatever breaks after. Then I fix it and move on to the next one.
 
 <br>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript">
-  <img src="https://skillicons.dev/icons?i=js" height="28" alt="JavaScript">
-  <img src="https://skillicons.dev/icons?i=react" height="28" alt="React">
-  <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js">
-  <img src="https://cdn.simpleicons.org/tanstack" height="28" alt="TanStack">
-  <img src="https://skillicons.dev/icons?i=tailwind" height="28" alt="Tailwind CSS">
-  <img src="https://skillicons.dev/icons?i=vercel" height="28" alt="Vercel">
-  <img src="https://skillicons.dev/icons?i=nodejs" height="28" alt="Node.js">
+  <img src="https://skillicons.dev/icons?i=ts" height="20" align="center"> TypeScript &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=js" height="20" align="center"> JavaScript &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=react" height="20" align="center"> React &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=nextjs" height="20" align="center"> Next.js
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python" height="28" alt="Python">
-  <img src="https://skillicons.dev/icons?i=pytorch" height="28" alt="PyTorch">
-  <img src="https://cdn.simpleicons.org/langchain" height="28" alt="LangChain">
-  <img src="https://skillicons.dev/icons?i=rust" height="28" alt="Rust">
-  <img src="https://skillicons.dev/icons?i=tauri" height="28" alt="Tauri">
+  <img src="https://cdn.simpleicons.org/tanstack" height="20" align="center"> TanStack &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=tailwind" height="20" align="center"> Tailwind &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=vercel" height="20" align="center"> Vercel &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=nodejs" height="20" align="center"> Node.js
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres" height="28" alt="Postgres">
-  <img src="https://skillicons.dev/icons?i=mongodb" height="28" alt="MongoDB">
-  <img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker">
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="28" alt="Kubernetes">
-  <img src="https://skillicons.dev/icons?i=cloudflare" height="28" alt="Cloudflare">
+  <img src="https://skillicons.dev/icons?i=python" height="20" align="center"> Python &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=pytorch" height="20" align="center"> PyTorch &nbsp;&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/langchain" height="20" align="center"> LangChain &nbsp;&nbsp;&nbsp; <img src="https://github.com/unslothai.png?size=40" height="20" align="center"> Unsloth
 </p>
 
-<sub>also: Unsloth, GPUI</sub>
+<p>
+  <img src="https://skillicons.dev/icons?i=rust" height="20" align="center"> Rust &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=tauri" height="20" align="center"> Tauri &nbsp;&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/zedindustries" height="20" align="center"> GPUI
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres" height="20" align="center"> Postgres &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=mongodb" height="20" align="center"> MongoDB &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=docker" height="20" align="center"> Docker &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=kubernetes" height="20" align="center"> Kubernetes &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=cloudflare" height="20" align="center"> Cloudflare
+</p>
