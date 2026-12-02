@@ -32,33 +32,20 @@ I learn by building the whole thing: the interface, the API, the deploy, and wha
 
 <br>
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts" width="36" height="36"><br><sub>TypeScript</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js" width="36" height="36"><br><sub>JavaScript</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=react" width="36" height="36"><br><sub>React</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nextjs" width="36" height="36"><br><sub>Next.js</sub></td>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/tanstack" width="36" height="36"><br><sub>TanStack</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tailwind" width="36" height="36"><br><sub>Tailwind</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vercel" width="36" height="36"><br><sub>Vercel</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36"><br><sub>Node.js</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cloudflare" width="36" height="36"><br><sub>Cloudflare</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker" width="36" height="36"><br><sub>Docker</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=kubernetes" width="36" height="36"><br><sub>Kubernetes</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" width="36" height="36"><br><sub>Postgres</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mongodb" width="36" height="36"><br><sub>MongoDB</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" width="36" height="36"><br><sub>Python</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=pytorch" width="36" height="36"><br><sub>PyTorch</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/langchain" width="36" height="36"><br><sub>LangChain</sub></td>
-    <td align="center" width="110"><img src="https://github.com/unslothai.png?size=64" width="36" height="36"><br><sub>Unsloth</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=rust" width="36" height="36"><br><sub>Rust</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tauri" width="36" height="36"><br><sub>Tauri</sub></td>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/zedindustries" width="36" height="36"><br><sub>GPUI</sub></td>
-  </tr>
-</table>
+**stack**
+
+`web`<br>
+<img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TanStack-0d1117?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack"> <img src="https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"> <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<br><br>
+
+`ai / ml`<br>
+<img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/Unsloth-0d1117?style=flat-square&logo=data:image/png;base64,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&logoColor=white" alt="Unsloth">
+<br><br>
+
+`native`<br>
+<img src="https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=white" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0d1117?style=flat-square&logo=tauri&logoColor=white" alt="Tauri"> <img src="https://img.shields.io/badge/GPUI-0d1117?style=flat-square&logo=zedindustries&logoColor=white" alt="GPUI">
+<br><br>
+
+`ship`<br>
+<img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Cloudflare-0d1117?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"> <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-0d1117?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"> <img src="https://img.shields.io/badge/Postgres-0d1117?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres"> <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<br><br>
