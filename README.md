@@ -32,4 +32,31 @@ Clear behavior first. Small pieces that are easy to delete. Something people can
 
 <br>
 
-<sub>TypeScript · Python · Rust · Postgres · MongoDB · Docker · Kubernetes · Cloudflare</sub>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript">
+  <img src="https://skillicons.dev/icons?i=js" height="28" alt="JavaScript">
+  <img src="https://skillicons.dev/icons?i=react" height="28" alt="React">
+  <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js">
+  <img src="https://cdn.simpleicons.org/tanstack" height="28" alt="TanStack">
+  <img src="https://skillicons.dev/icons?i=tailwind" height="28" alt="Tailwind CSS">
+  <img src="https://skillicons.dev/icons?i=vercel" height="28" alt="Vercel">
+  <img src="https://skillicons.dev/icons?i=nodejs" height="28" alt="Node.js">
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" height="28" alt="Python">
+  <img src="https://skillicons.dev/icons?i=pytorch" height="28" alt="PyTorch">
+  <img src="https://cdn.simpleicons.org/langchain" height="28" alt="LangChain">
+  <img src="https://skillicons.dev/icons?i=rust" height="28" alt="Rust">
+  <img src="https://skillicons.dev/icons?i=tauri" height="28" alt="Tauri">
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres" height="28" alt="Postgres">
+  <img src="https://skillicons.dev/icons?i=mongodb" height="28" alt="MongoDB">
+  <img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker">
+  <img src="https://skillicons.dev/icons?i=kubernetes" height="28" alt="Kubernetes">
+  <img src="https://skillicons.dev/icons?i=cloudflare" height="28" alt="Cloudflare">
+</p>
+
+<sub>also: Unsloth, GPUI</sub>
