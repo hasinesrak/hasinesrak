@@ -32,22 +32,33 @@ I learn by building the whole thing: the interface, the API, the deploy, and wha
 
 <br>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts" height="20" align="center"> TypeScript &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=js" height="20" align="center"> JavaScript &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=react" height="20" align="center"> React &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=nextjs" height="20" align="center"> Next.js
-</p>
-
-<p>
-  <img src="https://cdn.simpleicons.org/tanstack" height="20" align="center"> TanStack &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=tailwind" height="20" align="center"> Tailwind &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=vercel" height="20" align="center"> Vercel &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=nodejs" height="20" align="center"> Node.js
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" height="20" align="center"> Python &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=pytorch" height="20" align="center"> PyTorch &nbsp;&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/langchain" height="20" align="center"> LangChain &nbsp;&nbsp;&nbsp; <img src="https://github.com/unslothai.png?size=40" height="20" align="center"> Unsloth
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=rust" height="20" align="center"> Rust &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=tauri" height="20" align="center"> Tauri &nbsp;&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/zedindustries" height="20" align="center"> GPUI
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres" height="20" align="center"> Postgres &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=mongodb" height="20" align="center"> MongoDB &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=docker" height="20" align="center"> Docker &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=kubernetes" height="20" align="center"> Kubernetes &nbsp;&nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=cloudflare" height="20" align="center"> Cloudflare
-</p>
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts" width="36" height="36"><br><sub>TypeScript</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js" width="36" height="36"><br><sub>JavaScript</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=react" width="36" height="36"><br><sub>React</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nextjs" width="36" height="36"><br><sub>Next.js</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/tanstack" width="36" height="36"><br><sub>TanStack</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tailwind" width="36" height="36"><br><sub>Tailwind</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vercel" width="36" height="36"><br><sub>Vercel</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36"><br><sub>Node.js</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cloudflare" width="36" height="36"><br><sub>Cloudflare</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker" width="36" height="36"><br><sub>Docker</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=kubernetes" width="36" height="36"><br><sub>Kubernetes</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" width="36" height="36"><br><sub>Postgres</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mongodb" width="36" height="36"><br><sub>MongoDB</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" width="36" height="36"><br><sub>Python</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=pytorch" width="36" height="36"><br><sub>PyTorch</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/langchain" width="36" height="36"><br><sub>LangChain</sub></td>
+    <td align="center" width="110"><img src="https://github.com/unslothai.png?size=64" width="36" height="36"><br><sub>Unsloth</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=rust" width="36" height="36"><br><sub>Rust</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tauri" width="36" height="36"><br><sub>Tauri</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/zedindustries" width="36" height="36"><br><sub>GPUI</sub></td>
+  </tr>
+</table>
